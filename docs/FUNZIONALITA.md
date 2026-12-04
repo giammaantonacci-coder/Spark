@@ -1,6 +1,6 @@
 # Funzionalità e flusso utente – web app di test
 
-Bozza v0.1 · 4 dicembre 2026 · basata sulle decisioni di [ANALISI.md](ANALISI.md) §11 · nome, stile e colori: da definire
+Bozza v0.2 · 4 dicembre 2026 · basata sulle decisioni di [ANALISI.md](ANALISI.md) §11 · nome, stile e colori: da definire
 
 Questo documento descrive **cosa fa** l'app e **in che ordine**. Non contiene grafica.
 
@@ -13,6 +13,7 @@ Questo documento descrive **cosa fa** l'app e **in che ordine**. Non contiene gr
 3. **Attesa solo in auto.** Chi lascia il posto aspetta dentro l'auto, al massimo **5 minuti**, solo se vuole.
 4. **Utile anche senza segnalazioni.** Regole della via, strisce blu e "dove ho parcheggiato" funzionano ovunque.
 5. **Niente pagamenti nell'app.** Per le strisce blu si rimanda a EasyPark.
+6. **Gentilezza prima di tutto.** L'app nasce per aiutare il prossimo: chi la usa si impegna a essere gentile, altruista e corretto, per un mondo un po' più buono.
 
 ---
 
@@ -22,10 +23,28 @@ Questo documento descrive **cosa fa** l'app e **in che ordine**. Non contiene gr
 | # | Funzione | Note |
 |---|---|---|
 | A1 | Presentazione in 3 schermate | Segnala, prenota, guadagna punti |
+| A1b | **Impegno di gentilezza** | Ultima schermata della presentazione: l'utente si impegna a essere gentile e altruista con il prossimo. Si accetta con un pulsante "Mi impegno" (vedi §2b) |
 | A2 | Permessi | Posizione (obbligatoria) e notifiche (consigliate), con spiegazione chiara |
 | A3 | Accesso | Numero di telefono con SMS, oppure Google o Apple |
 | A4 | Veicolo | Tipo (auto, moto, furgone) e dimensione (piccola, media, grande), per abbinare posti adatti |
 | A5 | Punti di benvenuto | Un saldo iniziale per provare subito a prenotare |
+
+### 2b. L'impegno di gentilezza (testo proposto)
+
+> **Qui ci si aiuta.**
+> Ogni posto che lasci è un piccolo regalo a qualcuno che non conosci.
+> Mi impegno a:
+> - essere **gentile** con chi incontro, anche se è di fretta;
+> - **aiutare** il prossimo quando posso, senza chiedere nulla in cambio;
+> - essere **onesto**: segnalo solo posti veri e rispetto chi arriva;
+> - rispettare le **regole della strada** e la sicurezza di tutti.
+>
+> Insieme rendiamo le nostre città un po' più gentili.
+>
+> **[ Mi impegno ]**
+
+- L'impegno viene ricordato con piccoli messaggi nei momenti giusti. Per esempio dopo uno scambio: "Grazie, oggi hai reso la giornata di qualcuno più leggera."
+- Chi riceve un posto può dire **"Grazie"** a chi lo ha lasciato con un tocco. I grazie ricevuti si vedono sul profilo, accanto alla reputazione.
 
 ### B. Mappa (schermata principale)
 | # | Funzione | Note |
@@ -121,7 +140,7 @@ Questo documento descrive **cosa fa** l'app e **in che ordine**. Non contiene gr
 
 ### 4.1 Primo avvio
 ```
-Apertura → Presentazione (3 schermate) → Permessi (posizione, notifiche)
+Apertura → Presentazione (3 schermate) → Impegno di gentilezza ("Mi impegno") → Permessi (posizione, notifiche)
 → Accesso (telefono / Google / Apple) → Veicolo → Mappa (con punti di benvenuto)
 ```
 
@@ -136,7 +155,7 @@ Mappa → "Sto lasciando il posto"
    └─ Qualcuno prenota (solo se "Sì")
         → Avviso "Prenotato da Marco · Panda bianca · 400 m"
         → Attesa in auto (timer 5 min)
-        → Scambio: entrambi confermano → +5 e +3 (bonus attesa)
+        → Scambio: entrambi confermano → +5 e +3 (bonus attesa) → l'altro può dire "Grazie"
         → Se l'altro non arriva entro 5 min → chi aspetta può andare, senza penalità
 ```
 
@@ -179,26 +198,27 @@ Mappa → tocca una via → Regole (pulizia, divieti, ZTL)
 |---|---|
 | 1 | Apertura |
 | 2–4 | Presentazione (3) |
-| 5 | Permessi |
-| 6 | Accesso |
-| 7 | Veicolo |
-| 8 | Mappa |
-| 9 | Segnala · posizione |
-| 10 | Segnala · dettagli e "posso aspettare" |
-| 11 | Segnalazione attiva |
-| 12 | Prenotato! · attesa (timer 5 min) |
-| 13 | Scambio confermato |
-| 14 | Dettaglio del posto |
-| 15 | Navigazione / in arrivo |
-| 16 | Ho parcheggiato |
-| 17 | Era già occupato |
-| 18 | Strisce blu · orari e tariffe |
-| 19 | Regole della via · dettaglio e segnalazione |
-| 20 | Dove ho parcheggiato |
-| 21 | Punti e movimenti |
-| 22 | Attività (in corso e passate) |
-| 23 | Profilo, reputazione e livello |
-| 24 | Impostazioni (notifiche, privacy, veicoli) |
+| 5 | Impegno di gentilezza |
+| 6 | Permessi |
+| 7 | Accesso |
+| 8 | Veicolo |
+| 9 | Mappa |
+| 10 | Segnala · posizione |
+| 11 | Segnala · dettagli e "posso aspettare" |
+| 12 | Segnalazione attiva |
+| 13 | Prenotato! · attesa (timer 5 min) |
+| 14 | Scambio confermato |
+| 15 | Dettaglio del posto |
+| 16 | Navigazione / in arrivo |
+| 17 | Ho parcheggiato |
+| 18 | Era già occupato |
+| 19 | Strisce blu · orari e tariffe |
+| 20 | Regole della via · dettaglio e segnalazione |
+| 21 | Dove ho parcheggiato |
+| 22 | Punti e movimenti |
+| 23 | Attività (in corso e passate) |
+| 24 | Profilo, reputazione e livello |
+| 25 | Impostazioni (notifiche, privacy, veicoli) |
 
 ---
 
