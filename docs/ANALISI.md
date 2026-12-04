@@ -158,12 +158,10 @@ Nessuno unisce bene queste quattro cose:
 | 5 | Funzioni quotidiane | **Sì, da subito:** regole della via, dove ho parcheggiato, strisce blu |
 | 6 | Modello di business | **Gratis per ora.** Si decide più avanti, in base all'uso reale. |
 | 7 | Formato | **Web app installabile** per la fase di test |
-
-### Da definire nel prossimo passo
-- Durata massima dell'attesa di chi lascia il posto.
-- A cosa servono i punti: per esempio prenotare un posto in attesa, oppure avvisi prioritari.
-- Strisce blu: solo informazioni (zone, orari, tariffe) o anche pagamento tramite un partner?
-- Regole della via: da quali fonti prenderle (dati comunali, segnalazioni degli utenti).
+| 8 | Attesa massima | **5 minuti** |
+| 9 | A cosa servono i punti | **Prenotare un posto in attesa** e ricevere **avvisi prima degli altri** |
+| 10 | Strisce blu | **Solo informazioni** (zone, orari, tariffe), poi un rimando a **EasyPark** per pagare. Nessun pagamento dentro l'app. |
+| 11 | Regole della via | **Dati dei comuni e segnalazioni degli utenti** |
 
 ---
 
