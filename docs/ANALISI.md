@@ -1,6 +1,6 @@
 # App di segnalazione parcheggi – Analisi e ricerca di mercato
 
-Bozza v0.1 · 4 dicembre 2026 · nome, stile e colori: da definire
+Bozza v0.2 · 4 dicembre 2026 · nome, stile e colori: da definire
 
 ---
 
@@ -51,7 +51,8 @@ Ogni giorno milioni di posti si liberano, ma nessuno lo sa. L'app rende visibile
 3. **Luca, 27 anni, Napoli.** La sera esce in centro con gli amici. *Usa le app per tutto e condivide volentieri se c'è qualcosa in cambio.*
 
 ### Dove partire
-L'app funziona solo se nella stessa zona ci sono **tanti utenti** (vedi §6). Conviene partire da **una città e pochi quartieri densi**, per poi allargarsi.
+**Decisione: tutta Italia, per tutti.** L'app è aperta ovunque fin dal primo giorno.
+Resta il rischio della massa critica (vedi §6). Per attenuarlo, le funzioni "di tutti i giorni" (regole della via, dove ho parcheggiato, strisce blu) danno valore anche dove ci sono ancora pochi segnalatori. Inoltre la promozione iniziale può concentrarsi dove arrivano i primi utenti.
 
 ## 4. Il mercato
 
@@ -146,15 +147,23 @@ Nessuno unisce bene queste quattro cose:
 4. **Sicurezza alla guida**: l'interfaccia deve richiedere pochissime interazioni.
 5. **Abusi**: segnalazioni false o per scherzo.
 
-## 11. Decisioni da prendere insieme
+## 11. Decisioni prese
 
-1. **Città e quartieri di partenza.**
-2. **Target primario:** residenti la sera, professionisti o tutti?
-3. **Passaggio del posto con attesa sì o no**, oppure solo segnalazione ("chi primo arriva")?
-4. **Incentivo:** punti o crediti, reputazione, premi da partner, oppure nessuno?
-5. **Funzioni "di tutti i giorni"** da includere subito: regole della via, dove ho parcheggiato, strisce blu?
-6. **Modello di business** da puntare per primo.
-7. **Formato:** web app installabile per partire veloci, oppure app per gli store?
+| # | Tema | Decisione |
+|---|---|---|
+| 1 | Dove | **Tutta Italia** fin da subito |
+| 2 | Per chi | **Tutti**: residenti, pendolari, chi esce la sera, professionisti, genitori |
+| 3 | Passaggio del posto | **Chi lascia il posto può aspettare chi arriva per un tempo massimo, se vuole.** Non è obbligatorio. Se nessuno prenota, vale "chi primo arriva". L'attesa avviene in auto, in sosta regolare, mai a piedi. |
+| 4 | Incentivo | **Punti e reputazione.** I punti premiano la segnalazione (l'informazione), non vendono il posto. La reputazione sale con le segnalazioni confermate e scende con quelle false. |
+| 5 | Funzioni quotidiane | **Sì, da subito:** regole della via, dove ho parcheggiato, strisce blu |
+| 6 | Modello di business | **Gratis per ora.** Si decide più avanti, in base all'uso reale. |
+| 7 | Formato | **Web app installabile** per la fase di test |
+
+### Da definire nel prossimo passo
+- Durata massima dell'attesa di chi lascia il posto.
+- A cosa servono i punti: per esempio prenotare un posto in attesa, oppure avvisi prioritari.
+- Strisce blu: solo informazioni (zone, orari, tariffe) o anche pagamento tramite un partner?
+- Regole della via: da quali fonti prenderle (dati comunali, segnalazioni degli utenti).
 
 ---
 
